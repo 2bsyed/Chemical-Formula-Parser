@@ -1,0 +1,3352 @@
+--- FORMULA: H2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(H)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 2.016
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: O2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(O)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 31.998
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: N2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(N)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 28.014
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Cl2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(CL)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 70.900
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: F2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(F)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 37.996
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Co2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 44.009
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Ch4 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[32mELEMENT(H)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 16.043
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Nh3 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(N)
+[0m[32mELEMENT(H)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 17.031
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: H2O ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(H)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 18.015
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: H2O2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(H)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(O)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 34.014
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: O3 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(O)
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 47.997
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C2H6 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 30.070
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C3H8 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(8)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 44.097
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C4H10 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(10)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 58.124
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C6H6 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 78.114
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C2H5Oh ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(5)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(O)
+[0m[32mELEMENT(H)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 46.069
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Ch3Oh ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[32mELEMENT(H)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(O)
+[0m[32mELEMENT(H)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 32.042
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Nacl ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(NA)
+[0m[32mELEMENT(CL)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 58.440
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Kcl ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(K)
+[0m[32mELEMENT(CL)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 74.548
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Cacl2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(CA)
+[0m[32mELEMENT(CL)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 110.978
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Mgo ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(MG)
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 40.304
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: So2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(S)
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 64.058
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: So3 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(S)
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 80.057
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: H2S ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(H)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(S)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 34.076
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Ph3 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(P)
+[0m[32mELEMENT(H)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 33.998
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: P4 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(P)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 123.896
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Sio2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(SI)
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 60.083
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: No2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(N)
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 46.005
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: No ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(N)
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 30.006
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: N2O ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(N)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 44.013
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Hcl ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(H)
+[0m[32mELEMENT(CL)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 36.458
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Hf ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(H)
+[0m[32mELEMENT(F)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 20.006
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C6H12O6 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(12)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(O)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 180.156
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C12H22O11 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(12)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(22)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(O)
+[0m[33mNUMBER(11)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 342.297
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Ch3Ch2Oh ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[32mELEMENT(H)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(C)
+[0m[32mELEMENT(H)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(O)
+[0m[32mELEMENT(H)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 46.069
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C2H4 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 28.054
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C2H2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 26.038
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: (Ch3)2Oh ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [35mLPAREN '('
+[0m[32mELEMENT(C)
+[0m[32mELEMENT(H)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[35mRPAREN ')'
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Group -> '(' Formula ')'
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Group Number
+[0m[32mELEMENT(O)
+[0m[32mELEMENT(H)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 47.077
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Ch3(Ch2)4Ch3 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[32mELEMENT(H)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[35mLPAREN '('
+[0m[32mELEMENT(C)
+[0m[32mELEMENT(H)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[35mRPAREN ')'
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Group -> '(' Formula ')'
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Group Number
+[0m[32mELEMENT(C)
+[0m[32mELEMENT(H)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 86.178
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: (C2H5)2O ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [35mLPAREN '('
+[0m[32mELEMENT(C)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(5)
+[0m[36mMatched: Term -> Element Number
+[0m[35mRPAREN ')'
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Group -> '(' Formula ')'
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Group Number
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 74.123
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C1H1 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(1)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(1)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 13.019
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C1H2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(1)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 14.027
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C1H4 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(1)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 16.043
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C1H6 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(1)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 18.059
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C1H8 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(1)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(8)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 20.075
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C1H12 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(1)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(12)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 24.107
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C2H1 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(1)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 25.030
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C2H8 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(8)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 32.086
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C2H12 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(12)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 36.118
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C3H1 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(1)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 37.041
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C3H2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 38.049
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C3H4 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 40.065
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C3H6 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 42.081
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C3H12 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(12)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 48.129
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C4H1 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(1)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 49.052
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C4H2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 50.060
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C4H4 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 52.076
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C4H6 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 54.092
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C4H8 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(8)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 56.108
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C4H12 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(12)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 60.140
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C5H1 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(5)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(1)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 61.063
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C5H2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(5)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 62.071
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C5H4 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(5)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 64.087
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C5H6 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(5)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 66.103
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C5H8 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(5)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(8)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 68.119
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C5H12 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(5)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(12)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 72.151
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C6H1 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(1)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 73.074
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C6H2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 74.082
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C6H4 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 76.098
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C6H8 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(8)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 80.130
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C6H12 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(12)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 84.162
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Nacl2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(NA)
+[0m[32mELEMENT(CL)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 93.890
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Nao ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(NA)
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 38.989
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Nao2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(NA)
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 54.988
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Nas ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(NA)
+[0m[32mELEMENT(S)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 55.050
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Nas2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(NA)
+[0m[32mELEMENT(S)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 87.110
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Kcl2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(K)
+[0m[32mELEMENT(CL)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 109.998
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Ko ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(K)
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 55.097
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Ko2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(K)
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 71.096
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Ks ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(K)
+[0m[32mELEMENT(S)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 71.158
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Ks2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(K)
+[0m[32mELEMENT(S)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 103.218
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Cacl ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(CA)
+[0m[32mELEMENT(CL)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 75.528
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Cao ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(CA)
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 56.077
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Cao2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(CA)
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 72.076
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Cas ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(CA)
+[0m[32mELEMENT(S)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 72.138
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Cas2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(CA)
+[0m[32mELEMENT(S)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 104.198
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Mgcl ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(MG)
+[0m[32mELEMENT(CL)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 59.755
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Mgcl2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(MG)
+[0m[32mELEMENT(CL)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 95.205
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Mgo2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(MG)
+[0m[32mELEMENT(O)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 56.303
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Mgs ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(MG)
+[0m[32mELEMENT(S)
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Term -> Element
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 56.365
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: Mgs2 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(MG)
+[0m[32mELEMENT(S)
+[0m[36mMatched: Term -> Element
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 88.425
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C1H4 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(1)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 16.043
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C2H6 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(2)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 30.070
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C3H8 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(3)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(8)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 44.097
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C4H10 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(4)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(10)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 58.124
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C5H12 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(5)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(12)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 72.151
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C6H14 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(6)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(14)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 86.178
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C7H16 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(7)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(16)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 100.205
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C8H18 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(8)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(18)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 114.232
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C9H20 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(9)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(20)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 128.259
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C10H22 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(10)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(22)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 142.286
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C11H24 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(11)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(24)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 156.313
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C12H26 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(12)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(26)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 170.340
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C13H28 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(13)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(28)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 184.367
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C14H30 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(14)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(30)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 198.394
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C15H32 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(15)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(32)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 212.421
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C16H34 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(16)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(34)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 226.448
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C17H36 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(17)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(36)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 240.475
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C18H38 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(18)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(38)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 254.502
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C19H40 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(19)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(40)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 268.529
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C20H42 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(20)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(42)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 282.556
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C21H44 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(21)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(44)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 296.583
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C22H46 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(22)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(46)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 310.610
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C23H48 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(23)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(48)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 324.637
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C24H50 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(24)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(50)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 338.664
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C25H52 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(25)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(52)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 352.691
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C26H54 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(26)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(54)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 366.718
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C27H56 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(27)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(56)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 380.745
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C28H58 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(28)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(58)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 394.772
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
+--- FORMULA: C29H60 ---
+[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Enter formula: [32mELEMENT(C)
+[0m[33mNUMBER(29)
+[0m[36mMatched: Term -> Element Number
+[0m[32mELEMENT(H)
+[0m[33mNUMBER(60)
+[0m[36mMatched: Term -> Element Number
+[0m[36mMatched: Formula -> ε
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mMatched: Formula -> Term Formula
+[0m[36mParsing complete.
+[0m[97;44mValid formula
+Molecular Weight: 408.799
+[0m[0m
+Press Enter to continue...[3J[H[2J
+                       [1;36mCHEMICAL FORMULA PARSER[0m
+                        [32mPowered by Flex & Yacc[0m
+
+1. Parse a chemical formula
+2. Exit
+Choose: Bye
+
